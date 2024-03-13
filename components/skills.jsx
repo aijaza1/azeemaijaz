@@ -12,6 +12,82 @@ const skills = () => {
 
             <div className=' py-6 grid md:grid-cols-2 lg:grid-cols-4 gap-8'>
 
+
+
+            <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
+                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
+                    
+                    <div className='m-auto'>
+                        <Image 
+                        src='/assets/skills/java.png' 
+                        width='64'
+                        height='64'
+                        alt='/' />
+                    </div>
+                    <div className='flex flex-col items-center justify-center'>
+                        <h3>Java</h3>
+                    </div>
+                </div>
+                </div>
+
+
+            
+            <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
+                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
+                    
+                    <div className='m-auto'>
+                        <Image 
+                        src='/assets/skills/python.png' 
+                        width='64'
+                        height='64'
+                        alt='/' />
+                    </div>
+                    <div className='flex flex-col items-center justify-center'>
+                        <h3>Python</h3>
+                    </div>
+                </div>
+                </div>
+
+
+
+                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
+                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
+                    
+                    <div className='m-auto'>
+                        <Image 
+                        src='/assets/skills/c.png' 
+                        width='64'
+                        height='64'
+                        alt='/' />
+                    </div>
+                    <div className='flex flex-col items-center justify-center'>
+                        <h3>C</h3>
+                    </div>
+                </div>
+                </div>
+
+
+
+
+                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
+                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
+                    
+                    <div className='m-auto'>
+                        <Image 
+                        src='/assets/skills/sharp.png' 
+                        width='64'
+                        height='64'
+                        alt='/' />
+                    </div>
+                    <div className='flex flex-col items-center justify-center'>
+                        <h3>C#</h3>
+                    </div>
+                </div>
+                </div>
+
+
+
+
                 <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
                 <div className='grid grid-cols-2 gap-4 justify-center items-center'>
                     
@@ -63,107 +139,6 @@ const skills = () => {
                 </div>
 
 
-                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
-                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
-                    
-                    <div className='m-auto'>
-                        <Image 
-                        src='/assets/skills/python.png' 
-                        width='64'
-                        height='64'
-                        alt='/' />
-                    </div>
-                    <div className='flex flex-col items-center justify-center'>
-                        <h3>Python</h3>
-                    </div>
-                </div>
-                </div>
-
-
-                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
-                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
-                    
-                    <div className='m-auto'>
-                        <Image 
-                        src='/assets/skills/java.png' 
-                        width='64'
-                        height='64'
-                        alt='/' />
-                    </div>
-                    <div className='flex flex-col items-center justify-center'>
-                        <h3>Java</h3>
-                    </div>
-                </div>
-                </div>
-
-
-                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
-                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
-                    
-                    <div className='m-auto'>
-                        <Image 
-                        src='/assets/skills/c.png' 
-                        width='64'
-                        height='64'
-                        alt='/' />
-                    </div>
-                    <div className='flex flex-col items-center justify-center'>
-                        <h3>C</h3>
-                    </div>
-                </div>
-                </div>
-
-
-                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
-                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
-                    
-                    <div className='m-auto'>
-                        <Image 
-                        src='/assets/skills/sql1.png' 
-                        width='64'
-                        height='64'
-                        alt='/' />
-                    </div>
-                    <div className='flex flex-col items-center justify-center'>
-                        <h3>SQL</h3>
-                    </div>
-                </div>
-                </div>
-
-
-                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
-                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
-                    
-                    <div className='m-auto'>
-                        <Image 
-                        src='/assets/skills/vscode.png' 
-                        width='64'
-                        height='64'
-                        alt='/' />
-                    </div>
-                    <div className='flex flex-col items-center justify-center'>
-                        <h3>VS Code</h3>
-                    </div>
-                </div>
-                </div>
-
-
-                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
-                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
-                    
-                    <div className='m-auto'>
-                        <Image 
-                        src='/assets/skills/github1.png' 
-                        width='64'
-                        height='64'
-                        alt='/' />
-                    </div>
-                    <div className='flex flex-col items-center justify-center'>
-                        <h3>GitHub</h3>
-                    </div>
-                </div>
-                </div>
-
 
                 <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
                 <div className='grid grid-cols-2 gap-4 justify-center items-center'>
@@ -182,21 +157,61 @@ const skills = () => {
                 </div>
 
 
+
+
                 <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
                 <div className='grid grid-cols-2 gap-4 justify-center items-center'>
                     
                     <div className='m-auto'>
                         <Image 
-                        src='/assets/skills/nextjs.png' 
+                        src='/assets/skills/github1.png' 
                         width='64'
                         height='64'
                         alt='/' />
                     </div>
                     <div className='flex flex-col items-center justify-center'>
-                        <h3>NextJs</h3>
+                        <h3>Git</h3>
                     </div>
                 </div>
                 </div>
+
+                
+
+                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
+                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
+                    
+                    <div className='m-auto'>
+                        <Image 
+                        src='/assets/skills/sql1.png' 
+                        width='64'
+                        height='64'
+                        alt='/' />
+                    </div>
+                    <div className='flex flex-col items-center justify-center'>
+                        <h3>SQL</h3>
+                    </div>
+                </div>
+                </div>
+
+
+
+
+                <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>
+                <div className='grid grid-cols-2 gap-4 justify-center items-center'>
+                    
+                    <div className='m-auto'>
+                        <Image 
+                        src='/assets/skills/netlogo.png' 
+                        width='64'
+                        height='64'
+                        alt='/' />
+                    </div>
+                    <div className='flex flex-col items-center justify-center'>
+                        <h3>.NET</h3>
+                    </div>
+                </div>
+                </div>
+
 
 
                 <div className='p-4 shadow-xl rounded-xl hover:scale-105 ease-in duration-300'>

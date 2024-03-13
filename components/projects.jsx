@@ -14,6 +14,7 @@ import cap from '/public/assets/projects/capstoneposter.png';
 import post from '/public/assets/projects/postiflysc.png';
 import postsc from '/public/assets/projects/postsc.png';
 import chat from '/public/assets/projects/chatimg.png';
+import et from '/public/assets/projects/et.PNG';
 import ProjectItem from './ProjectItem';
 
 
@@ -47,6 +48,18 @@ const Projects = () => {
             tools='NextJS | React | TailwindCSS | Postgres'
           />
           <ProjectItem
+            title='Capstone Project'
+            backgroundImg={cap}
+            projectUrl='/capstone'
+            tools='Google Colab | Python | GitHub'
+          />
+          <ProjectItem
+            title='Expense Tracker'
+            backgroundImg={et}
+            projectUrl='/expense'
+            tools='C# | Asp.Net Core MVC | Microsoft SQL Server | HTML | CSS'
+          />
+          <ProjectItem
             title='Live Chat Room'
             backgroundImg={chat}
             projectUrl='/chat'
@@ -61,16 +74,16 @@ const Projects = () => {
           />
           */}
           <ProjectItem
-            title='Capstone Project'
-            backgroundImg={cap}
-            projectUrl='/capstone'
-            tools='Google Colab | Python | GitHub'
-          />
-          <ProjectItem
             title='JavaFX Race Track'
             backgroundImg={race}
             projectUrl='/car'
             tools='Java | JavaFX | IntelliJ'
+          />
+          <ProjectItem
+            title='Multi-threaded Print Server'
+            backgroundImg={fifo}
+            projectUrl='/fifo'
+            tools='C | Linux | Bash | Command Line'
           />
 
           

@@ -23,6 +23,7 @@ const Navbar = () => {
     '/fifo',
     '/postifly',
     '/chat',
+    '/expense',
   ];
 
   // Function to scroll to a specific section

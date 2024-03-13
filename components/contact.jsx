@@ -53,13 +53,13 @@ const contact = () => {
                         </div>
                     </a>
 
-                    <a href='mailto: aijaza@vcu.edu' alt='/' target='_blank'>
+                    <a href='mailto: azeemaijaz2009@gmail.com' alt='/' target='_blank'>
                         <div className='rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300'>
                             <AiOutlineMail />
                         </div>
                     </a>
 
-                    <a href='/assets/AzeemAijaz-Resume.pdf' alt='/' target='_blank'>
+                    <a href='/assets/Azeem_Aijaz_Resume.pdf' alt='/' target='_blank'>
                         <div className='rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300'>
                             <AiOutlineFilePdf />
                         </div>
