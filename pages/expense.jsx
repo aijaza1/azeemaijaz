@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import React from 'react';
 import '../app/globals.css'
-import et from '/public/assets/projects/et.PNG';
+import expenseimg from '/public/assets/projects/expensetracker.png';
 import { RiRadioButtonFill } from 'react-icons/ri';
 import Link from 'next/link';
 import Navbar from "../components/Navbar";
@@ -26,7 +26,7 @@ const expense = () => {
           className='absolute z-1'
           layout='fill'
           objectFit='cover'
-          src={et}
+          src={expenseimg}
           alt='/'
         />
                 

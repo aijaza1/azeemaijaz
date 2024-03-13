@@ -14,7 +14,7 @@ import cap from '/public/assets/projects/capstoneposter.png';
 import post from '/public/assets/projects/postiflysc.png';
 import postsc from '/public/assets/projects/postsc.png';
 import chat from '/public/assets/projects/chatimg.png';
-import et from '/public/assets/projects/et.PNG';
+import expenseimg from '/public/assets/projects/expensetracker.png';
 import ProjectItem from './ProjectItem';
 
 
@@ -55,7 +55,7 @@ const Projects = () => {
           />
           <ProjectItem
             title='Expense Tracker'
-            backgroundImg={et}
+            backgroundImg={expenseimg}
             projectUrl='/expense'
             tools='C# | Asp.Net Core MVC | Microsoft SQL Server | HTML | CSS'
           />
