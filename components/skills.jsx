@@ -225,7 +225,7 @@ const skills = () => {
                         alt='/' />
                     </div>
                     <div className='flex flex-col items-center justify-center'>
-                        <h3>NodeJs</h3>
+                        <h3>Node.js</h3>
                     </div>
                 </div>
                 </div>

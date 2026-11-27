@@ -11,9 +11,11 @@ const about = () => {
                 <p className='uppercase text-xl tracking-widest text-[#DA0037] mt-8'>About</p>
                 <h2 className='py-4'>Who I Am</h2>
 
-                <p className='py-2 text-gray-600'>I first discovered my interest with programming in High School, which influenced my decision to major in Computer Science. I am a very passionate and hardworking person and really enjoy solving problems.</p>
+                <p className='py-2 text-gray-600'>My interest in programming started in high school and eventually led me to pursue a degree in Computer Science at Virginia Commonwealth University. I've always enjoyed problem-solving and the creativity that comes with building software.</p>
 
-                <p className='py-2 text-gray-600'>I recently graduated from VCU with a Bachelors of Science majoring in Computer Science. I have worked on many projects in and out of school including working as an intern with NobleCanni to develop my Web Design and collaboration skills in a real professional setting. I have always been a very motivated individual and am ready to put all my effort into my next challenge.</p>
+                <p className='py-2 text-gray-600'>Since graduating, I've gained professional experience in testing and development, along with experience working on personal projects and exploring different technologies. I've had the opportunity to work with various programming languages and tools, continually expanding my technical skills and understanding of software engineering.</p>
+
+                <p className='py-2 text-gray-600'>I enjoy taking on new challenges, learning new technologies, and finding ways to improve how software is built and tested. I'm always looking to grow my knowledge and apply what I learn to new projects and experiences.</p>
       
             </div>
 

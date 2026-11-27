@@ -18,11 +18,11 @@ const main = () => {
                 </h1>
 
                 <h1 className='py-2 text-gray-700 text-2xl md:text-3xl mx-14 :'> 
-                    A Passionate Software Engineer / Full-Stack Developer
+                    Software Engineer
                 </h1>
 
                 <p className='py-4 text-gray-600 max-w-[60%] m-auto'>
-                    I am a recent VCU graduate with a B.S. in Computer Science. I am currently searching for a full-time offer.
+                Computer Science graduate from Virginia Commonwealth University with professional experience in testing and an interest in software development, automation, and problem-solving.
                 </p>
 
                 <div className='flex items-center justify-between max-w-[380px] m-auto py-4'>
